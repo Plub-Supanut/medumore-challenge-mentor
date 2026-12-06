@@ -1,0 +1,117 @@
+# การรักษาภาวะต่อมไทรอยด์เป็นพิษด้วยสารรังสีไอโอดีน
+# Speaker: ผศ. พญ.คนึงนิจ กิ่งเพชร | Topics: ฮอร์โมน | Key: yt_fERR422e8HM
+# [หมายเหตุสำคัญ — ไฟล์เสียงไม่ตรงกับหัวข้อ: เนื้อหาในไฟล์เสียง yt_fERR422e8HM.mp3 เป็นการบรรยายเรื่อง Facial Nerve Injury & Facial Reanimation Surgery โดย นพ.กฤษดา โควิทวิบูลย์ ภาควิชาโสต ศอ นาสิกวิทยา คณะแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ไม่ใช่เรื่องการรักษาภาวะต่อมไทรอยด์เป็นพิษด้วยสารรังสีไอโอดีน]
+
+สวัสดีครับ ผม นายแพทย์กฤษดา โควิทวิบูลย์ จากหน่วยศัลยกรรมตกแต่งและเสริมสร้างใบหน้า ภาควิชาโสต ศอ นาสิก คณะแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย วันนี้ผมจะมาบรรยายเกี่ยวกับเรื่องของ Facial Nerve Injury: Tips and Pearls for Management ซึ่งในพาร์ทของผมที่จะพูดต่อจากอาจารย์พานินี ก็จะพูดเรื่องเกี่ยวกับการผ่าตัด Facial Nerve Surgery และ Facial Reanimation
+
+Facial Nerve Reanimation Surgery คอนเทนต์ที่จะพูด ผมจะพูดเรื่องของ:
+1. Introduction: Dynamic และก็ Static procedure
+2. การ Approach Facial Reanimation Surgery โดยเน้นสำคัญก็คือ การมี facial muscle ในการ injury ก่อน 2 ปี กับการไม่มี facial muscle หลังจาก injury เกิน 2 ปี
+3. Future trend
+4. การสรุป Conclusion
+
+จากสไลด์นะครับ Facial nerve เนี่ย ส่วนใหญ่ระบบการทำงานของ Facial nerve ที่หน้าตาที่จะสามารถเคลื่อนไหวได้เนี่ย เกิดจาก:
+1. ต้องมีตัวต้นกำเนิด เหมือนกับแบตเตอรี่ จากกระแสที่นำมา
+2. ผ่านเส้นประสาท ซึ่งเปรียบเสมือนสายไฟ
+3. เมื่อไปอยู่ที่ Neuromuscular junction หรือ NMJ ก็เกิดการเคลื่อนไหวเป็นมอเตอร์
+
+ฉะนั้นเนี่ย ลักษณะของเส้นประสาทก็เปรียบเสมือนสายไฟซึ่งมีหลายๆ ชั้นหุ้มรวมกันนะครับ แล้วมีฟังก์ชันหรือหน้าที่แตกต่างกัน การ injury ด้วยวิธีไหนก็ตามต่อเส้นประสาทเนี่ย หลังจากเกิด injury จะเกิดการ degeneration ซึ่งเรียกว่า Wallerian degeneration หลังจากนั้นจะมีการสร้างตัว growth cone ขึ้นมานะครับ ตามแนว track ของเส้นประสาทเดิมถ้าทำได้ เรียกว่า Büngner band (bands of Büngner) เพื่อให้งอกไปและเกิดการ regenerate ของเส้นประสาทใหม่
+
+ซึ่ง critical point ของการที่จะรักษาหรือไม่รักษาเนี่ย อยู่ที่ว่ามันมีกล้ามเนื้อเนี่ยยังอยู่ หรือว่า atrophy ไปแล้ว กล้ามเนื้อที่ยังอยู่หรือ atrophy ไปแล้ว ตามตำราของทาง ENT เนี่ยจะอยู่ประมาณ 2 ปี ซึ่งในตำราของ PM&R หรือทางด้านอื่นอาจจะไม่เท่ากันนะครับ อาจจะปีหรือปีครึ่งก็ได้ ซึ่งระหว่างที่จะเกิด muscle atrophy เนี่ย ถ้าเรารู้ว่ามี injury แน่ๆ เนี่ย การใช้ไฟฟ้า stimulate ก็สามารถที่จะช่วย maintain muscle ไว้ให้สามารถมีฟังก์ชันและเกิดการขยับอยู่ได้
+
+สำหรับ time to repair เนี่ย มีเปเปอร์ออกมาชัดเจนนะครับ อย่างเช่นเปเปอร์นี้ที่พูดว่า หลังจากที่ทำ Hypoglossal nerve anastomosis หลังจาก Acoustic neuroma resection แล้วเนี่ย ถ้ายิ่งทำช้าเท่าไหร่ ดีเลย์ไปประมาณสักปีหรือ 2 ปีเนี่ย result ก็จะสู้การ regenerate หรือการ repair ตั้งแต่แรกๆ ไม่ได้นะครับ
+
+Facial Nerve Reanimation Surgery เนี่ย ส่วนใหญ่ถ้าแบ่งตามกรรมวิธีที่ทำเนี่ย จะแบ่งได้เป็น 2 แบบ ก็คือ Dynamic procedure กับ Static procedure:
+- **Dynamic procedure:** ความหมายของมันก็คือ ขณะอยู่นิ่งและขยับเคลื่อนไหวเนี่ย สามารถที่จะฟังก์ชันของ facial nerve 2 ข้างได้ใกล้เคียงกัน โดยที่อาจจะมีความแตกต่างกันเล็กน้อยหรือไม่แตกต่างกันเลย
+- **Static procedure:** นี่คือ หลังจากที่เราทำเสร็จแล้วเนี่ย ลักษณะคนไข้เมื่ออยู่ resting หรืออยู่นิ่งเนี่ย จะทำให้การมองไม่ค่อยแตกต่างกัน แต่ถ้าเกิดว่ามีการเคลื่อนไหวหรือการขยับของ facial muscle ก็ยังเห็นความแตกต่างกันได้
+
+การ approach สำหรับ Facial Reanimation Surgery เนี่ย อย่างแรกก็คือ:
+1. **Approach ที่ 1:** Facial muscle เนี่ยยังดีอยู่ไหม และการ injury มาไม่เกิน 2 ปี จุดประสงค์ของการทำตรงนี้ เราจะ repair ของ facial innervation ให้กลับมามีการเลี้ยงเส้นประสาทใหม่
+   - **1.1** ถ้าสามารถที่จะ repair ได้: วิธีการ repair ก็ทำได้ 2-3 อย่างก็คือ Direct anastomosis, การใช้ nerve อื่นๆ มาทำเป็น nerve graft, หรือการใช้ nerve conduit
+   - **1.2** ถ้าเราไม่สามารถที่จะ repair injured facial nerve ได้ โดยที่ไม่มี proximal มาเลี้ยงแล้วเนี่ย วิธีการที่จะรักษาหรือว่า management ก็คือ จะใช้ nerve transposition หรือใช้ facial nerve crossover
+2. **Approach ที่ 2:** ถ้าเกิดว่าไม่มี facial muscle แล้ว หรือ injury มาเกิน 2 ปีแล้วเนี่ย หลักการทำก็คือ เราจะ reconstruction ของตัว motor unit ซะเป็นหลักนะครับ ทำได้ 2 อย่างก็คือ:
+   - **2.1 Muscle transfer:** อาจจะเป็น regional muscle transfer หรือเป็น free muscle transfer
+   - **2.2 Palliative surgery:** หรือที่เรียกกันว่า static procedure นั่นเองนะครับ
+
+มาดูประเด็นแรก (1.1) ก็คือสามารถที่จะ repair ตัว facial nerve ได้เนี่ย ทำได้ 3 รูปแบบ ก็คือ Direct anastomosis เลย, ใช้ nerve graft, หรือใช้ nerve conduit ซึ่ง objective ของวิธีเนี้ยก็อยู่ที่การที่จะ repair ตัว facial innervation ให้กลับมา โดย condition เนี่ยก็ต้องมี facial nerve proximal และ distal นะครับ แล้วก็ injury มาไม่เกิน 2 ปี facial muscle ก็ยังมีและสามารถจะฟังก์ชันได้ดีอยู่
+
+คีย์เวิร์ดสำคัญในการที่จะเกิด anastomosis ก็คือ ต้องทำใน microvascular anastomosis นะครับ โดยต้องให้ direct axonoplasm เนี่ยชนกันดีนะครับ tension ต้องฟรี (tension-free) นะครับ และการเย็บเนี่ย เย็บ epineurium ด้วย 9-0 หรือ 10-0 monofilament nylon; environment ต้องไม่ติดเชื้อ sterile และที่สำคัญก็คือ environment ต้องมี vascularized tissue อยู่ห่อหุ้มมาก ไม่งั้นเส้นประสาทไม่สามารถที่จะมีชีวิตกลับมาได้
+
+มีการศึกษาชัดเจนนะครับว่า ถ้าเกิดว่า tension ยิ่งเยอะเนี่ย โอกาสที่จะ fail หรือประสบความล้มเหลวในการต่อเส้นประสาทจะค่อนข้างเยอะมากนะครับ มันชัดเจนว่ามี relationship แบบ inverse กันระหว่าง tension กับ outcome ของการต่อเส้นประสาท อันนี้ในสัตว์ทดลองก็ได้พูดไว้ชัดเจนเหมือนกัน
+
+นอกเหนือจากการต่อโดยการเย็บเนี่ย ในสัตว์ทดลองมีการทดลองในหนู คือทดลองใช้โดยการใช้ตัว fibrin glue ในการติดเส้นประสาทโดยที่ไม่ต้องใช้ในการเย็บ เพราะว่ามีการทดลองเขาพบว่า การที่จะเย็บเนี่ย suture material มันจะทำให้เกิด fibrotic เกิด inflammation อยู่ในตรงนั้นได้ ซึ่งก็ทำให้การติดต่อไม่ดีนะครับ แต่เพียงแต่ว่าการใช้วิธี fibrin glue ต้องระวังเพราะว่าความ stable ของมัน การ shearing force อะไรต่างๆ ก็ลำบาก ฉะนั้นก็มีบางเปเปอร์ที่ลอง apply โดยการเย็บ suture โดยหลวมๆ แล้วก็ไม่ injury มาก แล้วก็ใช้ fibrin glue ช่วยประกอบ ซึ่งอยู่ในขั้นตอนของสัตว์ทดลองอยู่ แต่ในของ ENT เราที่ทำก็คือ ถ้าเกิดว่ามีการ injury ในระดับสูง เช่นในระดับ middle ear หรืออะไรซึ่งไม่สามารถที่จะเย็บซ่อมแซมได้เนี่ย ส่วนใหญ่เราวางเส้นประสาท proximal-distal ไว้ด้วยกัน แล้วก็ใส่ fibrin glue ไปโดยไม่ต้องเย็บ หรือเย็บสัก 1-2 stitch ได้ ก็ถือว่าเป็นวิธีที่ยอมรับได้ในการรักษาคนไข้สำหรับเส้นประสาทที่ขาดในระดับขั้นที่สูงนะครับ
+
+ลำดับต่อไปก็คือการทำ Nerve graft: Nerve graft เนี่ยเป็น gold standard ของการทำ facial reanimation นะครับ เราเลือกขนาด caliber ที่พอๆ กันนะครับ โดย tension-free และก็สำคัญก็คือ เราอย่า reroute ตัวเส้นประสาทให้มันลอยออกมาได้มาก เพราะการ reroute มากเนี่ยจะทำให้ destroy เส้นเลือดที่ไปเลี้ยงเส้นประสาทเหมือนกัน ซึ่งในกรณีนี้จะทำให้การติดไม่ค่อยดีเท่าไหร่นะครับ
+
+ส่วน Nerve conduit เนี่ย ใช้กรณีที่ไม่มี nerve graft จริงๆ มาใช้นะครับ จะเป็นท่อ หรือเป็นโพลิเมอร์ต่างๆ หรือว่าบางทีก็เป็นเส้นเลือดดำนะครับ ซึ่งมีส่วนประกอบของอาจจะใส่พวก silicone, laminin, ใส่ collagen เข้าไป ซึ่งเป็นตัวนำให้เส้นประสาทเข้ามาชนกันได้ ซึ่งการใช้ nerve conduit เนี่ย ถ้าเทียบกันจริงๆ ผลก็จะสู้ direct anastomosis หรือ nerve graft ไม่ได้ มีการทดลองเป็น commercial nerve conduit ก็คือใช้เป็น nerve allograft นะครับ มาต่อโดยการใช้ neurosuppressive / immunosuppressive ใหม่ก็คือตัว Tacrolimus มาใช้ ซึ่งการใช้ systemic Tacrolimus นี่คือการทดลองในหนู จะพบว่าหนูที่ใช้ commercial nerve allograft แล้วใช้ Tacrolimus เสริมในการที่เป็น systemic เนี่ย โอกาสที่จะเกิด neuroregenerative และก็ neuroprotective effect จะสูงกว่าการไม่ใช้ Tacrolimus ซึ่งก็อยู่ในขั้นการทดลองนะครับ ในอนาคตอาจจะเห็นผลการทดลองที่ชัดเจนและ apply มาใช้กับมนุษย์ได้มากกว่านี้ ณ ตอนนี้อยู่ในขั้นของสัตว์ทดลองอยู่
+
+ประเด็นต่อไป (1.2) ก็คือ ในกรณีที่เราไม่สามารถที่จะต่อเส้นประสาทโดยตรงได้เนี่ย ก็มีประเด็นคือเหมือนกับว่าผ่าตัดอะไรไปก็ตาม หรือเราไม่สามารถที่จะหา proximal ของตัว facial nerve มาได้แล้ว ฉะนั้นเราต้องหาแหล่งพลังงานหรือแหล่งแบตเตอรี่ใหม่ที่จะใช้ในการทำให้ facial nerve มันฟังก์ชันได้ facial muscle ฟังก์ชันได้นะครับ condition ก็คือ injury มาไม่เกิน 2 ปี proximal stump มันไม่สามารถที่จะหาได้แล้ว แต่ facial muscle ก็ยังดีอยู่ ฉะนั้นสิ่งที่ทำได้ก็คือ:
+1. ทำเป็น Nerve transposition
+2. ทำเป็น Cross-facial nerve (crossover)
+
+Nerve transposition เนี่ย ส่วนใหญ่ก็นิยมจากแหล่งต่างๆ นะครับ: Hypoglossal nerve, Spinal accessory nerve, motor nerve root ของตัว cervical plexus, หรือใหม่ๆ แล้วก็เป็น Masseteric nerve นะครับ
+- **Hypoglossal nerve (CN XII):** นิยมใช้และทำกันมานานหลายสิบปีนะครับ แต่ว่าปัญหาที่เกิดก็คือ มันทำให้มีตัว donor site morbidity ค่อนข้างสูง เช่น จะเกิด tongue atrophy ประมาณ 50-70% แล้วก็จะมีเรื่องของการกินการกลืนก็จะยากลงประมาณ 20-40% ฉะนั้นเนี่ย การที่ใช้ทั้งเส้นมา บางทีก็มี apply โดยการใช้แค่ครึ่งเส้นมาต่อ (hemi-hypoglossal) อย่างนี้เป็นต้น เพื่อลดโอกาสที่จะเกิดตัว donor site morbidity
+- **Spinal accessory nerve (CN XI):** ก็ไม่เป็นที่นิยมเพราะว่าเกิด winging scapula เกิด complication กับตัว donor site ได้เหมือนกันนะครับ
+- **Motor nerve root ของ cervical plexus:** ก็ไม่ค่อยเป็นที่นิยมเท่าไหร่
+- **Masseteric nerve:** ที่นิยมและก็มีเปเปอร์ออกมาเยอะๆ ในช่วงหลังๆ ก็คือเป็นการใช้ Masseteric nerve เป็น motor nerve ของ cranial nerve ที่ 5 มาต่อกับ facial nerve เองนะครับ จะต่อโดยตรง direct หรือว่าต่อโดยใช้ great auricular มาเป็น nerve graft ก็ตามที (ถ้ามี gap ต่อไม่ได้ตึงมาก ใช้ great auricular nerve graft เชื่อม gap ประมาณ 5-6 เซนติเมตรกำลังดี)
+
+จากประสบการณ์ที่ทำเองที่จุฬาลงกรณ์ ทำร่วมกับอาจารย์พานินีเอง จะเห็นเคส intraoperative ใช้ masseteric nerve ต่อด้วย great auricular nerve graft ประมาณ 5-6 ซม. เข้ากับ distal facial nerve stump (เคสมี complication ที่หู facial nerve ยุ่ย หา proximal ไม่ได้) และตัวอย่างเคสเด็กหญิง 13 ปี ผ่าหูมาจาก cholesteatoma มี AOM และมี trauma ต่อ facial nerve หลังทำ masseteric-facial nerve anastomosis
+
+ข้อเสียอีกประการหนึ่งของการใช้ masseteric ก็คือ หลังจากที่ movement เนี่ยจะเห็นว่าตัว upper branch เนี่ย หรือตัว frontal หรือตัว zygomatic เนี่ย movement มันอาจจะดีสู้ lower branch ไม่ได้ เช่นพวก buccal หรือตัว marginal mandibular branch ซึ่งสามารถที่จะ move ได้ค่อนข้างดีและ effective กว่านะครับ และคนไข้จะต้องใช้การกัดนะครับ
+
+ข้อดีของการใช้ masseteric-facial nerve ก็คือ:
+1. Donor site morbidity จะค่อนข้างต่ำ
+2. วิธีการ training หลังจากที่ต่อเส้นประสาทแล้วจะทำได้ง่ายกว่าการใช้ hypoglossal เพราะ hypoglossal เนี่ยเราจะต้องให้คนไข้ขยับลิ้น ถึงจะมีการขยับของ facial muscles ได้ แต่ว่าของ masseteric เนี่ยจะใช้การกัด ซึ่งการกัดกับการยิ้มเนี่ย ตัวการทำงานจะไม่ค่อยได้ต่างกันนัก ฉะนั้นการ training หลังจากที่เราต่อเส้นประสาทไปจะสามารถทำได้ค่อนข้างง่าย และ donor site morbidity เกี่ยวกับลิ้นก็จะน้อยเมื่อเทียบกับการใช้ nerve 12 hypoglossal nerve มาใช้
+
+มีการทดลองลงใน PRS ปี 2012 นะครับ เทียบกันระหว่างการใช้ hemi-hypoglossal nerve เทียบกับ masseteric nerve พบว่าทั้ง 2 วิธีเนี่ยสามารถที่จะต่อแล้วได้ผลค่อนข้างดี satisfy ทั้ง hypoglossal และ masseteric nerve แต่ว่า masseteric nerve เนี่ยสิ่งที่ดีกว่าคือ มี symmetry ที่ดีกว่า onset ของการ movement เนี่ยค่อนข้างเกิดได้ค่อนข้างไวกว่า และก็ที่สำคัญก็คือ avoid donor site morbidity
+
+มีอีกเปเปอร์หนึ่งซึ่งอาจจะขัดกันนะครับ ก็คือปี 2016 ใน Archive Neurol ที่บอกมาว่า เทียบกันระหว่างการใช้ direct hemi-hypoglossal nerve neurorrhaphy, hemi-hypoglossal nerve-facial โดยใช้ graft, แล้วก็ใช้ masseteric-facial nerve ปรากฏว่าการใช้ direct ของ hypoglossal-facial เนี่ย ดูเหมือนว่าจะได้ satisfy มากที่สุดเมื่อเทียบกับวิธีอื่น โดยที่ masseteric-facial ก็รองลงมา แล้วเขาก็ไม่แนะนำการต่อ hemi-hypoglossal facial neurorrhaphy โดยมี graft เนี่ยเขาให้ avoid ไปนะครับ ซึ่งทั้ง 2 วิธีแรกคือใช้แบบไม่มี graft direct กับ masseteric ก็ได้ผลค่อนข้างดี แต่เทียบกันเนี่ยเขาบอกว่า direct ของ nerve 12 อาจจะดูดีกว่านิดนึงนะครับ
+
+วิธีการอื่นนอกจากนั้นก็คือเป็นการใช้ Cross-facial nerve graft ซึ่งใช้ nerve 7 อีกข้างนึงนะครับ ย้ายขึ้นมาในการ anastomosis แทน โดยผ่านใช้ nerve graft ก็เป็น sural nerve graft นะครับ ข้อเสียของมันคือเทคนิคมันค่อนข้างยาก ก็ใช้เวลานาน take time กว่าเส้นประสาทจะ regenerate มาข้าม sural nerve ไปอีกฝั่งนึงจะต้องใช้เวลาค่อนข้างนาน 9 เดือน 12 เดือน และที่สำคัญก็คืออาจจะทำให้ด้านตรงข้ามที่ facial nerve ดีอยู่แล้วเนี่ยเกิด paralysis ได้ มีการทดลองใน PRS ปี 2018 นะครับ ทดลองว่าการใช้ cross-facial nerve graft เนี่ยเทียบกับ masseteric-facial transposition เนี่ยอย่างไหนได้ผลดีกว่ากันใน incomplete facial paralysis ผลก็คือบอกว่า การใช้ masseteric-facial nerve transposition เนี่ย ก็ค่อนข้าง symmetry มากกว่า degree ของ recovery ค่อนข้างดีมากกว่า level satisfy เมื่อเทียบกับใช้ cross-facial nerve graft เนี่ย ก็ masseteric-facial เนี่ยก็ค่อนข้างจะดีมากกว่านะครับ ในเทรนด์ปัจจุบันก็คือจะค่อนข้างใช้ masseteric-facial nerve มากกว่าในการทำ nerve transposition นะครับ
+
+Approach ที่ 2 นะครับ ก็คือสิ่งที่ไม่มี facial muscle แล้ว facial muscle มัน atrophy ไปแล้ว หรือว่าเกิด injury มามากกว่า 2 ปีแล้วเนี่ย หลักการสำคัญก็คือ มันไม่สามารถที่จะ... ถึงต่อให้มีเส้นประสาทมาเลี้ยงเนี่ย muscles มันก็ไม่สามารถฟังก์ชันได้แล้ว ฉะนั้นต้องเอา muscle อื่นมาใช้ในการ reanimation แทน ซึ่งสิ่งที่ทำได้คือการใช้ Muscle transfer:
+- **Regional muscle transfer:** ที่ใช้กันก็จะมีหลายรูปแบบ ที่ค่อนข้างนิยมใช้ก็คือเป็น Temporalis muscle, เป็น Masseteric muscle, และก็บาง condition หน่อยใช้ Digastric muscle มาช่วยนะครับ
+- **Free muscle transfer:** ที่นิยมที่สุดก็เป็น Gracilis muscle, รองลงมาก็เป็น Serratus anterior, Latissimus dorsi, หรือ Pectoralis minor free muscle transfer
+  - ตัวอย่างใช้ Gracilis muscle: harvest มาทั้งเส้นเลือด เส้นประสาท แล้วก็ต่อหลอดเลือดดำ หลอดเลือดแดง และต่อเส้นประสาท มีการทดลองใน PRS ปี 2013 ต่อ Gracilis muscle transfer กับ cross-facial nerve graft เทียบกับมาต่อกับ masseteric nerve ซึ่งเขาก็สรุปว่า การมาต่อกับ masseteric nerve เนี่ย ให้ symmetry ของข้างที่ดีกว่า และก็ degree recovery ก็ดีกว่าการใช้ต่อ Gracilis muscle จาก cross-facial nerve graft
+
+ส่วน **2.2 Palliative surgery / Static procedure:**
+ใช้ในคนไข้ที่ prognosis ไม่ค่อยดีแล้ว หรือ survive ได้อีกไม่นานนะครับ แล้วก็ nerve หรือ muscle เนี่ยไม่มี available สำหรับ dynamic procedure แล้ว เราถึง consider มาทำ static procedure นอกเหนือจากการนี้ บางทีการใช้ static procedure ก็ใช้ในกรณีที่ทำร่วมกันกับ dynamic procedure ซึ่งให้ผลเป็น immediate benefit ระหว่างที่รอ dynamic ที่จะออกฤทธิ์ในการต่อเส้นประสาทไปเนี่ย เราทำ static procedure ที่ทำให้คนไข้ดูไม่อับอาย ให้ดูทั้ง 2 ข้างเท่าๆ กันดีก่อนนะครับ ซึ่งการทำ static ส่วนใหญ่เป็น immediate restoration ผลเห็นขึ้นชัดเจน แต่ว่าเห็นแต่ตอน resting เท่านั้น ตอน movement อาจจะไม่ได้ดีเท่าไหร่นะครับ
+
+Static procedure เนี่ยจะแบ่งเป็น:
+- **Upper face:** เช่น Forehead lift, Brow lift, Eyelid procedure ต่างๆ เช่น Gold weight placement, การทำ Palpebral spring, การทำ Lateral tarsorrhaphy
+- **Midface กับ Lower face:** ที่สำคัญก็คือเป็นการ lifting สิ่งที่มี sagging เพราะเวลาที่ facial มันมี paralysis นานๆ เนี่ยมันจะมีการ sagging คือ นอกจากการไม่ move แล้วเนี่ย toning หรือความตึงตัวเนี่ยมันจะย่อหย่อนลงไป ฉะนั้นการ laxity การหย่อนยานเมื่อเทียบกับข้างที่ไม่มี paralyze เนี่ยจะชัดกว่า ชัดเจน ฉะนั้นก็จะมี material ต่างๆ มาใช้ในการทำ static procedure ใน midface กับ lower face:
+  - Autologous fascia lata: ต้อง separate incision ต้องเสียเวลาในการไป harvest มานะครับ
+  - Freeze-dried dermis พวก ADM เป็น AlloDerm: สบายดีไม่ต้อง harvest แต่ AlloDerm มีความยืดหยุ่นและ last long อาจจะไม่ค่อยนานเท่าไหร่
+  - Synthetic ต่างๆ เช่น Expanded polytetrafluoroethylene เช่น Gore-Tex: ดีก็จริงเป็น synthetic แต่ว่ามันมี risk สำหรับ infection และก็ extrusion ง่าย
+  - Suspension suturing เฉยๆ
+  - Multi-vectoring suspension: จากเดิม static sling เป็น one vector แต่หน้า move มากกว่า 1 vector เลยพัฒนาเป็น multi-vectoring suspension ดึงในมุมหลายๆ แบบ เพื่อให้หน้าดู more symmetry มากที่สุด จะใช้ suture suspension หรือ multi-suture แล้ว fixation กับ screw หรืออะไรก็ได้หลายๆ แบบ
+  - Barbed thread หรือ Cone thread ในการช่วย lifting: immediate result ค่อนข้างดีครับ แต่ว่า long term อาจจะอยู่ได้ประมาณ 3-6 เดือน ไม่นานมากเท่าไหร่ เป็น temporary effect มากกว่า เหมาะกับทำระหว่างรอ dynamic procedure ออกฤทธิ์
+- **Adjunctive procedure อื่นๆ:** Facelift, Brow lift, Temporal lift, Neck lift ช่วยให้ more symmetry ใน resting state มากขึ้น
+- **Nostril stenosis / External valve collapse:** ในคนไทยประสบการณ์จริงเจอค่อนข้างน้อย โครงสร้างจมูกไม่ค่อยเหมือนฝรั่ง เพราะว่าตัว nostril ใหญ่ ตัว ala หรือปีกจมูกค่อนข้างบาน ฉะนั้น nostril stenosis, external valve collapse จะไม่ค่อยมีปัญหา แต่ฝรั่งอาจจะเจอค่อนข้างเยอะ เช่นการใช้ alar batten graft หรือ fascia sling ตัว nostril
+
+**อนาคตต่อไป (Future Trends):**
+- **Artificial muscle:** ในสัตว์ทดลองเป็นตัวโพลิเมอร์อย่างนึง ซึ่งมีลวดและ electrode อยู่ข้างใน เวลารับกระแสกระตุ้นโพลิเมอร์ก็จะเกิดการหดตัว มีการ movement ขึ้น หลักการคือต่อ sensor จากตาข้างปกติ พอ muscle ด้านปกติขยับ sensor จะรับและส่งสัญญาณผ่านแบตเตอรี่มากระตุ้น artificial muscle ให้เกิดการหดตัว ยืดตัว ทำให้กระพริบตา/ปิดตาคล้ายกับตาฝั่งตรงข้าม (ยังอยู่ในสัตว์ทดลอง)
+- **Tissue engineering กับ Stem cell therapy:** จะเป็นสิ่งสำคัญในการช่วยเรื่องของ facial reanimation มีหลายเปเปอร์ศึกษาเกี่ยวกับ stem cell ที่มาจาก Adipose-derived stem cells (ADSCs) บอกว่าช่วย promote peripheral nerve repair ในหนู และอาจมีการ apply มาใช้ต่อไปในเรื่องของ acellular nerve matrix หรือ nerve conduit ที่สามารถ induce ให้เกิดการ regenerate muscle หรือ nerve ได้ค่อนข้างดีและเร็วมากขึ้น
+
+**โดยสรุป:**
+- Facial nerve reanimation เป็นศาสตร์หนึ่งที่ค่อนข้าง challenging field ในปัจจุบัน
+- เทคนิค nerve transfer ที่ most popular ที่สุดยังยกให้เป็น Masseteric nerve กับ facial nerve reanimation (และที่ดีที่สุดคือทำ masseteric-facial บวกกับ end-to-side หรือ hemi-hypoglossal facial nerve reanimation สำหรับ lower branch)
+- Static procedure ยังถูกนำมาใช้เป็น adjunctive ให้ immediate result ระหว่างที่รอ dynamic procedure ออกฤทธิ์ เพื่อให้คนไข้มีหน้าตาที่ symmetry และไม่ดูเป็น palsy หรือพิการผิดปกติ
+- ในอนาคตอันใกล้ การพัฒนาทางด้าน regenerative medicine, tissue engineering และ artificial muscle น่าจะมี role ให้กลับมาใช้ได้จริงๆ
+
+ขอบคุณมากครับ
+
+## Key Medical Facts, Numbers & Game Traps
+- **คำเตือนความตรงกันของไฟล์:** ไฟล์เสียง `yt_fERR422e8HM.mp3` ไม่ใช่เรื่องไทรอยด์เป็นพิษ/รังสีไอโอดีน แต่เป็นบรรยายศัลยกรรมตกแต่งใบหน้าเรื่อง **Facial Nerve Injury & Reanimation Surgery** โดย **นพ.กฤษดา โควิทวิบูลย์**
+- **จุดตัดสำคัญ (Critical Point) ของการผ่าตัด Facial Nerve:**
+  - **Injury < 2 ปี** (กล้ามเนื้อใบหน้ายังไม่ฝ่อ/atrophy; ตามตำรา ENT = **2 ปี**, ตำรา PM&R อาจใช้ **1–1.5 ปี**): มุ่ง **Repair innervation** (Direct anastomosis / Nerve graft / Nerve conduit) หรือถ้าไม่มี proximal stump ใช้ **Nerve transposition / Cross-facial nerve graft**
+  - **Injury > 2 ปี** (กล้ามเนื้อ atrophy แล้ว): ต้อง reconstruct motor unit ใหม่ด้วย **Muscle transfer** (Regional: Temporalis, Masseteric, Digastric; Free: **Gracilis** นิยมสุด, Serratus anterior, Latissimus dorsi, Pectoralis minor) หรือทำ **Static / Palliative procedure**
+- **ตัวเลขและหลักสำคัญทางเทคนิค:**
+  - การเย็บเส้นประสาท: เย็บ epineurium ด้วย **9-0 หรือ 10-0 monofilament nylon**, ต้อง **tension-free**, sterile, มี vascularized tissue ห่อหุ้ม (tension สูง = fail สูง, inverse relationship)
+  - กรณี injury สูง (เช่น middle ear) เย็บซ่อมไม่ได้: วาง proximal-distal ชิดกัน + **fibrin glue** (หรือเย็บ **1–2 stitches**)
+  - Great auricular nerve graft เชื่อม gap ประมาณ **5–6 ซม.**
+  - **Hypoglossal nerve (CN XII) transfer:** เสี่ยง donor site morbidity สูง (**tongue atrophy 50–70%**, กลืน/กินลำบาก **20–40%**) จึงดัดแปลงใช้ **hemi-hypoglossal**; **Spinal accessory (CN XI)** เสี่ยง **winging scapula** (ไม่นิยม)
+  - **Masseteric nerve (CN V) transfer:** นิยมสุดในปัจจุบัน (morbidity ต่ำ ฝึกง่ายเพราะใช้การกัดใกล้เคียงกับการยิ้ม; จุดอ่อนคือ upper branch ขยับสู้ lower branch ไม่ได้)
+  - **Cross-facial nerve graft (ใช้ sural nerve graft):** ใช้เวลานาน **9–12 เดือน** เสี่ยงฝั่งดีเกิดอัมพาตได้
+  - **Barbed / Cone thread (Static):** เห็นผลทันที แต่เป็น temporary effect อยู่ได้ประมาณ **3–6 เดือน**
+  - **Nostril stenosis / External valve collapse:** พบในฝรั่งบ่อย แต่ในคนไทยพบน้อยมากเพราะปีกจมูก/รูจมูกกว้างกว่า

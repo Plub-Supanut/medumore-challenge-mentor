@@ -1,0 +1,74 @@
+[
+  {
+    "youtube_id": "MSjhuhA_6Nk",
+    "url": "https://youtu.be/MSjhuhA_6Nk",
+    "title": "มะเร็งลำไส้ใหญ่และการป้องกัน",
+    "speaker": "",
+    "topic": "อันดับมะเร็ง",
+    "game": "Game 2 – Puzzle",
+    "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=MSjhuhA_6Nk! This is most likely caused by:\n\nThis video is age-restricted. Therefore, you are unable to retrieve transcripts for it without authenticating yourself.\n\nUnfortunately, Cookie Authentication is temporarily unsupported in youtube-transcript-api, as recent changes in YouTube's API broke the previous implementation. I will do my best to re-implement it as soon as possible.\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+  },
+  {
+    "youtube_id": "aFohVU9YTPk",
+    "url": "https://www.youtube.com/watch?v=aFohVU9YTPk&list=PLx8cRAGzcAmFPNJYEAzKKrKjCJqTFbQw0&index=145",
+    "title": "การใช้ยาปฏิชีวนะอย่างปลอดภัย",
+    "speaker": "อ. นพ.นพดล วัชระชัยสุรพล",
+    "topic": "แพ้ยา",
+    "game": "Game 2 – Puzzle",
+    "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=aFohVU9YTPk! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+  },
+  {
+    "youtube_id": "N_ieUTCVB4w",
+    "url": "https://www.youtube.com/watch?v=N_ieUTCVB4w&list=PLx8cRAGzcAmFPNJYEAzKKrKjCJqTFbQw0&index=148",
+    "title": "โรคตับคั่งไขมัน",
+    "speaker": "รศ. พญ.วรนุช จงศรีสวัสดิ์",
+    "topic": "โรคทางเดินอาหาร",
+    "game": "Game 2 – Puzzle",
+    "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=N_ieUTCVB4w! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+  },
+  {
+    "youtube_id": "yGYruA6fZv8",
+    "url": "https://www.youtube.com/watch?v=yGYruA6fZv8&list=PLx8cRAGzcAmFPNJYEAzKKrKjCJqTFbQw0&index=146",
+    "title": "โรคไทรอยด์ทางตา",
+    "speaker": "อ. พญ.วรรณกรณ์ พฤกษากร",
+    "topic": "ฮอร์โมน",
+    "game": "Game 4 – Sumo",
+    "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=yGYruA6fZv8! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+  },
+  {
+    "youtube_id": "JD3zWRmrqkg",
+    "url": "https://www.youtube.com/watch?v=JD3zWRmrqkg&list=PLx8cRAGzcAmFPNJYEAzKKrKjCJqTFbQw0&index=139",
+    "title": "เด็กติดเกม",
+    "speaker": "อ. พญ.ปริชวัน จันทร์ศิริ",
+    "topic": "โรคทางจิตใจ",
+    "game": "Game 4 – Sumo",
+    "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=JD3zWRmrqkg! This is most likely caused by:\n\nThe video is unplayable for the following reason: Please sign in\n\nAdditional Details:\n - This helps protect our community. \n - Learn more\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+  },
+  {
+    "youtube_id": "MTMtx4Nnhyk",
+    "url": "https://youtu.be/MTMtx4Nnhyk",
+    "title": "การออกกำลังกายฟื้นฟูปอด",
+    "speaker": "อ. พญ.จิรภา แจ่มไพบูลย์",
+    "topic": "อวัยวะภายใน",
+    "game": "Game 4 – Sumo",
+    "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=MTMtx4Nnhyk! This is most likely caused by:\n\nThis video is age-restricted. Therefore, you are unable to retrieve transcripts for it without authenticating yourself.\n\nUnfortunately, Cookie Authentication is temporarily unsupported in youtube-transcript-api, as recent changes in YouTube's API broke the previous implementation. I will do my best to re-implement it as soon as possible.\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+  },
+  {
+    "youtube_id": "ceCApmNt1HQ",
+    "url": "https://www.youtube.com/watch?v=ceCApmNt1HQ&list=PLx8cRAGzcAmFPNJYEAzKKrKjCJqTFbQw0&index=142",
+    "title": "PrEP ยาต้านเชื้อเอชไอวี (HIV)",
+    "speaker": "ศ.กิตติคุณ นพ.ประพันธ์ ภานุภาค",
+    "topic": "โรคติดเชื้อ",
+    "game": "Game 4 – Sumo",
+    "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ceCApmNt1HQ! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+  },
+  {
+    "youtube_id": "H7005jfTI1g",
+    "url": "https://www.youtube.com/watch?v=H7005jfTI1g&list=PLx8cRAGzcAmFPNJYEAzKKrKjCJqTFbQw0&index=141",
+    "title": "ฝุ่น PM2.5",
+    "speaker": "ผศ. นพ.ธิติวัฒน์ ศรีประสาธน์",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "game": "Game 4 – Sumo",
+    "error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=H7005jfTI1g! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!"
+  }
+]

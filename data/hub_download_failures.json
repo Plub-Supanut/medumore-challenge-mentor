@@ -1,0 +1,69 @@
+[
+  {
+    "clip_key": "hub_upg_1155",
+    "hub_category": "ติดจอ ฬ จุฬา",
+    "source_type": "youtube",
+    "urls": [
+      "https://youtu.be/JD3zWRmrqkg"
+    ],
+    "title": "เด็กติดเกม",
+    "speaker": "",
+    "topics": [
+      "โรคทางจิตใจ"
+    ],
+    "games": [
+      "Game 4 – Sumo"
+    ],
+    "course_id": 1155,
+    "slug": "เด็กติดเกม",
+    "medumore_url": "https://www.medumore.org/course/%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%81%E0%B8%A1",
+    "duration_sec": 381,
+    "error": "https://youtu.be/JD3zWRmrqkg rc=1: /yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+  },
+  {
+    "clip_key": "hub_tc_1154",
+    "hub_category": "ติดจอ ฬ จุฬา",
+    "source_type": "youtube",
+    "urls": [
+      "https://youtu.be/5q6m3dPCqCU"
+    ],
+    "title": "ปัญหาเด็กดื้อรับมือได้อย่างไร",
+    "speaker": "",
+    "topics": [
+      "EF 9 ด้าน",
+      "โรคทางจิตใจ"
+    ],
+    "games": [
+      "Game 2 – Puzzle",
+      "Game 4 – Sumo"
+    ],
+    "course_id": 1154,
+    "slug": "ปัญหาเด็กดื้อรับมือได้อย่างไร",
+    "medumore_url": "https://www.medumore.org/course/%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B8%94%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3",
+    "duration_sec": 435,
+    "error": "https://youtu.be/5q6m3dPCqCU rc=1: /yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+  },
+  {
+    "clip_key": "hub_tc_1121",
+    "hub_category": "ติดจอ ฬ จุฬา",
+    "source_type": "youtube",
+    "urls": [
+      "https://youtu.be/riCnOKK0RjE"
+    ],
+    "title": "อาการเวียนศีรษะบ้านหมุน",
+    "speaker": "",
+    "topics": [
+      "โรคไม่ติดต่อเรื้อรัง",
+      "แพ้ยา"
+    ],
+    "games": [
+      "Game 2 – Puzzle",
+      "Game 4 – Sumo"
+    ],
+    "course_id": 1121,
+    "slug": "อาการเวียนศีรษะบ้านหมุน",
+    "medumore_url": "https://www.medumore.org/course/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A8%E0%B8%B5%E0%B8%A3%E0%B8%A9%E0%B8%B0%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%99",
+    "duration_sec": 473,
+    "error": "https://youtu.be/riCnOKK0RjE rc=1: ERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+  }
+]

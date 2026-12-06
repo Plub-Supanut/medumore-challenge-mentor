@@ -1,0 +1,548 @@
+[
+  {
+    "slug": "morkhorloa63",
+    "url": "https://www.medumore.org/course/morkhorloa63",
+    "title": "โนโรไวรัส (Norovirus) : ไวรัสฤดูหนาวที่ต้องรู้จัก!",
+    "topic": "โนโรไวรัส",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "time-and-baby",
+    "url": "https://www.medumore.org/course/time-and-baby",
+    "title": "เวลาคุณภาพกับพัฒนาการเด็ก",
+    "topic": "EF 9 ด้าน",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "summer-skin-diseases",
+    "url": "https://www.medumore.org/course/summer-skin-diseases",
+    "title": "ดูแลผิวหน้าร้อนจากโรคผิวหนัง",
+    "topic": "โรคผิวหนัง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "hives",
+    "url": "https://www.medumore.org/course/hives",
+    "title": "โรคลมพิษ ผื่นแดงบนผิวหนัง อันตรายแค่ไหน?",
+    "topic": "โรคผิวหนัง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "Knowacnebeforeusingmedication",
+    "url": "https://www.medumore.org/course/Knowacnebeforeusingmedication",
+    "title": "รู้จักสิวก่อนใช้ยา",
+    "topic": "โรคผิวหนัง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "ความเข้าใจโรคSLEกับโรคไต",
+    "url": "https://www.medumore.org/course/ความเข้าใจโรคSLEกับโรคไต",
+    "title": "ความเข้าใจโรค SLE กับโรคไต",
+    "topic": "โรค SLE",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa71",
+    "url": "https://www.medumore.org/course/morkhorloa71",
+    "title": "Post-Earthquake Dizziness Syndrome : ทำไมหลังแผ่นดินไหวแล้วยังคงมีอาการเวียนหัว?",
+    "topic": "กระตุ้นไมเกรน",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "Cancerisknownearlyandcanbecured",
+    "url": "https://www.medumore.org/course/Cancerisknownearlyandcanbecured",
+    "title": "มะเร็ง รู้เร็วรักษาได้",
+    "topic": "อันดับมะเร็ง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa86",
+    "url": "https://www.medumore.org/course/morkhorloa86",
+    "title": "ภัยเงียบมะเร็งปอด ตรวจพบเร็ว รักษาได้",
+    "topic": "อันดับมะเร็ง",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa8",
+    "url": "https://www.medumore.org/course/morkhorloa8",
+    "title": "ปฏิบัติตัวอย่างไร ให้ห่างไกลจาก \"มะเร็งปอด\"",
+    "topic": "อันดับมะเร็ง",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "howdoyouknowcervicalcancer",
+    "url": "https://www.medumore.org/course/howdoyouknowcervicalcancer",
+    "title": "รู้ได้อย่างไรว่าเป็นมะเร็งปากมดลูก",
+    "topic": "อันดับมะเร็ง",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "HPV9",
+    "url": "https://www.medumore.org/course/HPV9",
+    "title": "วัคซีน HPV 9 สายพันธุ์ ป้องกันมะเร็งปากมดลูก",
+    "topic": "อันดับมะเร็ง",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa84",
+    "url": "https://www.medumore.org/course/morkhorloa84",
+    "title": "มะเร็งไต รู้ไว้ ไม่สายเกิน",
+    "topic": "อันดับมะเร็ง",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa54",
+    "url": "https://www.medumore.org/course/morkhorloa54",
+    "title": "เอาตัวรอดจากสาธารณภัย: ดินโคลนถล่ม",
+    "topic": "เบอร์สายด่วน",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa13",
+    "url": "https://www.medumore.org/course/morkhorloa13",
+    "title": "ทำอย่างไรเมื่อเกิดเหตุวินาศภัย",
+    "topic": "เบอร์สายด่วน",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa96",
+    "url": "https://www.medumore.org/course/morkhorloa96",
+    "title": "การเอาตัวรอดจากอัคคีภัย",
+    "topic": "เบอร์สายด่วน",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa52",
+    "url": "https://www.medumore.org/course/morkhorloa52",
+    "title": "รู้ทันอุทกภัย : เตรียมพร้อมรับมือน้ำท่วม",
+    "topic": "เบอร์สายด่วน",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa80",
+    "url": "https://www.medumore.org/course/morkhorloa80",
+    "title": "น้ำติดคอ = ภาวะวิกฤต!อย่าคิดว่าแค่ไอ",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "firstaid",
+    "url": "https://www.medumore.org/course/firstaid",
+    "title": "การปฐมพยาบาลเมื่อสิ่งแปลกปลอมติดหลอดลม",
+    "topic": "เบอร์สายด่วน",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "drugallergy",
+    "url": "https://www.medumore.org/course/drugallergy",
+    "title": "รู้ได้อย่างไรว่าแพ้ยา และแพ้ยาแก้อย่างไร",
+    "topic": "แพ้ยา",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "repeateddrugallergy",
+    "url": "https://www.medumore.org/course/repeateddrugallergy",
+    "title": "การแพ้ยาซ้ำและวิธีการป้องกัน",
+    "topic": "แพ้ยา",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa57",
+    "url": "https://www.medumore.org/course/morkhorloa57",
+    "title": "เอ็นเสด (NSAIDs) : ใช้ไม่ระวัง อาจทำร้ายสุขภาพคุณ!",
+    "topic": "แพ้ยา",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "Cronhdisease",
+    "url": "https://www.medumore.org/course/Cronhdisease",
+    "title": "โรคโครห์น (Cronh's disease)",
+    "topic": "โรคทางเดินอาหาร",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "boweldisease",
+    "url": "https://www.medumore.org/course/boweldisease",
+    "title": "โรคลำไส้ใหญ่อักเสบเรื้อรัง (ulcerative colitis)",
+    "topic": "โรคทางเดินอาหาร",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "blood-transfusion",
+    "url": "https://www.medumore.org/course/blood-transfusion",
+    "title": "วิธีสังเกตเมื่อถ่ายเป็นเลือด กับการรักษาด้วยการส่องกล้อง",
+    "topic": "โรคทางเดินอาหาร",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa64",
+    "url": "https://www.medumore.org/course/morkhorloa64",
+    "title": "ซอยจุ๊เสี่ยงตาย...อันตรายจากพยาธิในอาหารดิบ",
+    "topic": "โรคทางเดินอาหาร",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa31",
+    "url": "https://www.medumore.org/course/morkhorloa31",
+    "title": "ก้อยปลา แฝงปรสิต ชิมคำเดียวเสี่ยงอันตรายถึงชีวิต",
+    "topic": "โรคทางเดินอาหาร",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "เตือนเหล่าทาสดูแลตัวเองอย่างไรเมื่อถูกสัตว์เลี้ยงกัด",
+    "url": "https://www.medumore.org/course/เตือนเหล่าทาสดูแลตัวเองอย่างไรเมื่อถูกสัตว์เลี้ยงกัด",
+    "title": "เตือนเหล่าทาส ดูแลตัวเองอย่างไรเมื่อถูกสัตว์เลี้ยงกัด",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa44",
+    "url": "https://www.medumore.org/course/morkhorloa44",
+    "title": "โรคฉี่หนู...อันตรายที่มาพร้อมฤดูฝน",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa69",
+    "url": "https://www.medumore.org/course/morkhorloa69",
+    "title": "ฮันตาไวรัส ไวรัสจากหนูที่ต้องรู้!",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa61",
+    "url": "https://www.medumore.org/course/morkhorloa61",
+    "title": "พิษสุนัขบ้าใกล้ตัว: ป้องกันอย่างไรให้ปลอดภัย?",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa77",
+    "url": "https://www.medumore.org/course/morkhorloa77",
+    "title": "ทำความรู้จัก \"ริ้นฝอยทราย\" รู้ไว้ไกล \"ลิชมาเนีย\"",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa83",
+    "url": "https://www.medumore.org/course/morkhorloa83",
+    "title": "ระวัง! ไข้ดิน ไม่ได้ติดแค่ตอนเดิน",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa25",
+    "url": "https://www.medumore.org/course/morkhorloa25",
+    "title": "ไวรัสนิปาห์ แรงกว่าโควิด 19...จริงหรือ?",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa89",
+    "url": "https://www.medumore.org/course/morkhorloa89",
+    "title": "ทำความรู้จักไข้หวัดนก H5N1",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa76",
+    "url": "https://www.medumore.org/course/morkhorloa76",
+    "title": "แอนแทรกซ์ : กินวัวมั่ว เสี่ยงทั่วหมู่บ้าน",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa73",
+    "url": "https://www.medumore.org/course/morkhorloa73",
+    "title": "กินกุ้งแช่น้ำปลา เสี่ยงตาบอด? จาก ‘พยาธิปอดหนู’",
+    "topic": "สัตว์พาหะ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "nutritionandtheelderly",
+    "url": "https://www.medumore.org/course/nutritionandtheelderly",
+    "title": "โภชนาการกับผู้สูงอายุ",
+    "topic": "สารอาหารสำคัญ 2 ข้อ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "Howtoeat",
+    "url": "https://www.medumore.org/course/Howtoeat",
+    "title": "กินอย่างไรให้ปลอดโรค",
+    "topic": "โรคไม่ติดต่อเรื้อรัง",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "tec-elderly",
+    "url": "https://www.medumore.org/course/tec-elderly",
+    "title": "เทคนิคผู้สูงอายุกินอาหารอย่างปลอดภัย",
+    "topic": "ขาดสารอาหาร",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa85",
+    "url": "https://www.medumore.org/course/morkhorloa85",
+    "title": "โปรตีนผง กินยังไงไม่เสี่ยงมะเร็งลำไส้?",
+    "topic": "สารอาหารสำคัญ 2 ข้อ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "How-do-parents-cope-When-the-child-has-premature-growth",
+    "url": "https://www.medumore.org/course/How-do-parents-cope-When-the-child-has-premature-growth",
+    "title": "พ่อแม่รับมือยังไง เมื่อลูกมีภาวะโตก่อนวัย",
+    "topic": "ฮอร์โมน",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "goldenage",
+    "url": "https://www.medumore.org/course/goldenage",
+    "title": "เข้าใจวัยทอง",
+    "topic": "ฮอร์โมน",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "melatonin",
+    "url": "https://www.medumore.org/course/melatonin",
+    "title": "เมลาโทนิน ตัวช่วยนอนหลับ แต่ไม่ใช่ยานอนหลับ",
+    "topic": "ฮอร์โมน",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "depression",
+    "url": "https://www.medumore.org/course/depression",
+    "title": "รู้ได้อย่างไรว่าเป็นโรคซึมเศร้า",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "DepressionintheElderly",
+    "url": "https://www.medumore.org/course/DepressionintheElderly",
+    "title": "ภาวะซึมเศร้าในผู้สูงอายุ",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "cant-stop-eating",
+    "url": "https://www.medumore.org/course/cant-stop-eating",
+    "title": "โรคกินไม่หยุด",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "mentalhealthworkingpeople",
+    "url": "https://www.medumore.org/course/mentalhealthworkingpeople",
+    "title": "สุขภาพจิตวัยทำงาน ประเด็นที่องค์กรไม่ควรมองข้าม",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "Post-Vacation-Blues",
+    "url": "https://www.medumore.org/course/Post-Vacation-Blues",
+    "title": "ซึมหนักหลังไปเที่ยว “ภาวะ Post Vacation Blues” ใครๆ ก็เป็นได้",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa72",
+    "url": "https://www.medumore.org/course/morkhorloa72",
+    "title": "PTSD : เมื่อแผ่นดินไหวสะเทือนใจเรา",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "Manage-your-stress-easily",
+    "url": "https://www.medumore.org/course/Manage-your-stress-easily",
+    "title": "จัดการความเครียดด้วยตัวเองอย่างง่ายๆ",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa82",
+    "url": "https://www.medumore.org/course/morkhorloa82",
+    "title": "อัลปราโซแลม: ยาคลายใจที่ต้องใช้ให้ถูกวิธี",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa67",
+    "url": "https://www.medumore.org/course/morkhorloa67",
+    "title": "ยาโปร 4×100 วิกฤติยาเสพติดวัยรุ่น",
+    "topic": "โรคทางจิตใจ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "ความสำคัญของไตกับอวัยวะอื่นๆ",
+    "url": "https://www.medumore.org/course/ความสำคัญของไตกับอวัยวะอื่นๆ",
+    "title": "ความสำคัญของไตกับอวัยวะอื่นๆ",
+    "topic": "อวัยวะภายใน",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "know-heart-disease",
+    "url": "https://www.medumore.org/course/know-heart-disease",
+    "title": "รู้จักโรคหัวใจ",
+    "topic": "โรคไม่ติดต่อเรื้อรัง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "ลิ้นหัวใจและโรคลิ้นหัวใจ",
+    "url": "https://www.medumore.org/course/ลิ้นหัวใจและโรคลิ้นหัวใจ",
+    "title": "ลิ้นหัวใจ และโรคลิ้นหัวใจ",
+    "topic": "อวัยวะภายใน",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "heart-transplant",
+    "url": "https://www.medumore.org/course/heart-transplant",
+    "title": "ปลูกถ่ายหัวใจ",
+    "topic": "อวัยวะภายใน",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "Foragoodlifelookingafteryourliver",
+    "url": "https://www.medumore.org/course/Foragoodlifelookingafteryourliver",
+    "title": "ดูแลตับดี ชีวิตดี For a good life, looking after your liver",
+    "topic": "อวัยวะภายใน",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa66",
+    "url": "https://www.medumore.org/course/morkhorloa66",
+    "title": "ระวัง! ไข้หวัดใหญ่ : การระบาดครั้งใหญ่ในญี่ปุ่นและสิ่งที่ต้องรู้",
+    "topic": "โรคติดเชื้อ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa87",
+    "url": "https://www.medumore.org/course/morkhorloa87",
+    "title": "RSV รับมือให้ทัน ป้องกันได้ก่อนป่วย",
+    "topic": "โรคติดเชื้อ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa58",
+    "url": "https://www.medumore.org/course/morkhorloa58",
+    "title": "โรคไอกรน ภัยใกล้ตัวในโรงเรียนที่พ่อแม่ต้องรู้!",
+    "topic": "โรคติดเชื้อ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa93",
+    "url": "https://www.medumore.org/course/morkhorloa93",
+    "title": "ไข้กาฬหลังแอ่น เข้าใจให้ชัด ก่อนจะสายเกินไป",
+    "topic": "โรคติดเชื้อ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa49",
+    "url": "https://www.medumore.org/course/morkhorloa49",
+    "title": "Mpox สายพันธุ์ Clade 1",
+    "topic": "โรคติดเชื้อ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa95",
+    "url": "https://www.medumore.org/course/morkhorloa95",
+    "title": "“รู้ทันอีโบล่า โรคร้ายที่โลกยังเฝ้าระวัง”",
+    "topic": "โรคติดเชื้อ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "badissleep",
+    "url": "https://www.medumore.org/course/badissleep",
+    "title": "นอนแย่ขั้นไหน อาจเข้าสู่ภาวะหยุดหายใจได้",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "chronic-cough",
+    "url": "https://www.medumore.org/course/chronic-cough",
+    "title": "ไอเรื้อรัง เรื่องเล็กที่อาจกลายเป็นเรื่องใหญ่",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa18",
+    "url": "https://www.medumore.org/course/morkhorloa18",
+    "title": "PM 2.5 ปัญหากวนใจ",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa39",
+    "url": "https://www.medumore.org/course/morkhorloa39",
+    "title": "พิษฝุ่น PM2.5 ปัญหาเรื้อรังคร่าชีวิต",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa59",
+    "url": "https://www.medumore.org/course/morkhorloa59",
+    "title": "ปอดพังจากบุหรี่ไฟฟ้า : ทำไมถึงอันตรายกว่าที่คิด?",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "morkhorloa92",
+    "url": "https://www.medumore.org/course/morkhorloa92",
+    "title": "สัญญาณเตือนลิ่มเลือดอุดตันที่ปอด รู้เร็วช่วยชีวิตได้",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "CCHS",
+    "url": "https://www.medumore.org/course/CCHS",
+    "title": "รู้จักโรค CCHS ภาวะหยุดหายใจขณะหลับในเด็ก",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "Respiratory-allergy-to-COVID-19",
+    "url": "https://www.medumore.org/course/Respiratory-allergy-to-COVID-19",
+    "title": "ภูมิแพ้ทางเดินหายใจกับโควิด-19",
+    "topic": "ภาวะเสี่ยงที่เกี่ยวกับระบบหายใจ",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "diabetes",
+    "url": "https://www.medumore.org/course/diabetes",
+    "title": "การดูแลตนเองเมื่อเป็นเบาหวาน",
+    "topic": "โรคไม่ติดต่อเรื้อรัง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "Obesity",
+    "url": "https://www.medumore.org/course/Obesity",
+    "title": "โรคอ้วน ประตูสู่อีกหลายโรคร้าย",
+    "topic": "โรคไม่ติดต่อเรื้อรัง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "การวัดความดันโลหิตด้วยเครื่องชนิดพกพาHomebloodpressuremonitoring",
+    "url": "https://www.medumore.org/course/การวัดความดันโลหิตด้วยเครื่องชนิดพกพาHomebloodpressuremonitoring",
+    "title": "การวัดความดันโลหิตด้วยเครื่องชนิดพกพา (Home blood pressure monitoring)",
+    "topic": "โรคไม่ติดต่อเรื้อรัง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "Stroke-Fast-Track",
+    "url": "https://www.medumore.org/course/Stroke-Fast-Track",
+    "title": "โรคหลอดเลือดสมองกับช่องทางด่วน Stroke Fast Track",
+    "topic": "โรคไม่ติดต่อเรื้อรัง",
+    "match_level": "Strong"
+  },
+  {
+    "slug": "fingertipsugartest",
+    "url": "https://www.medumore.org/course/fingertipsugartest",
+    "title": "เจาะตรวจน้ำตาลปลายนิ้ว",
+    "topic": "โรคไม่ติดต่อเรื้อรัง",
+    "match_level": "Possible"
+  },
+  {
+    "slug": "morkhorloa60",
+    "url": "https://www.medumore.org/course/morkhorloa60",
+    "title": "หลอดเลือดสมองตีบ : สัญญาณเตือนและการป้องกันก่อนสาย",
+    "topic": "โรคไม่ติดต่อเรื้อรัง",
+    "match_level": "Possible"
+  }
+]

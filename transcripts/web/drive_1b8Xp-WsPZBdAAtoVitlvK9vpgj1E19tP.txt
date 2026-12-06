@@ -1,0 +1,9 @@
+# ปรับความคิด เปลี่ยนพฤติกรรม พิชิตโรคนอนไม่หลับ
+# Topic: โรคทางจิตใจ | Key: drive_1b8Xp-WsPZBdAAtoVitlvK9vpgj1E19tP
+# Source: [จากเว็บ รพ.จุฬาฯ/MDCU] (Drive 2021 ID stalled)
+
+- การรักษาโรคนอนไม่หลับเรื้อรังแบบไม่พึ่งยา (First-line) คือ CBT-i (Cognitive Behavioral Therapy for Insomnia):
+  1. Sleep Hygiene (สุขอนามัยการนอน): ตื่นเวลาเดิมทุกวัน งดคาเฟอีน/แอลกอฮอล์ก่อนนอน ห้องมืดเงียบเย็น
+  2. Stimulus Control: ใช้เตียงเพื่อการนอนและเพศสัมพันธ์เท่านั้น ถ้านอนไม่หลับเกิน 15–20 นาทีให้ลุกจากเตียง
+  3. Sleep Restriction: จำกัดเวลาบนเตียงให้ใกล้เคียงเวลานอนหลับจริง เพื่อเพิ่ม Sleep efficiency
+  4. Cognitive Restructuring: ลดความวิตกกังวลและความเชื่อผิดๆ เรื่องการนอน
