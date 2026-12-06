@@ -1,0 +1,87 @@
+name: Medical content correction
+description: แจ้งแก้ไขเนื้อหาทางการแพทย์ พร้อมอ้างอิงคลิปและตำแหน่งต้นทาง
+title: "[Content]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        เนื้อหาทุกข้อใน study kit ต้องตรวจย้อนกลับไปยังต้นทางได้
+        กรุณากรอก **Topic ID**, **คลิป/แหล่งอ้างอิง MedUMORE + timestamp**, **ข้อความปัจจุบัน**
+        และ **ข้อความที่เสนอแก้** ให้ครบ เพื่อให้ผู้ตรวจทานตรวจสอบได้
+        เอกสารนี้เป็นสื่อทบทวนความรู้ ไม่ใช่คำแนะนำทางการแพทย์
+
+  - type: input
+    id: topic-id
+    attributes:
+      label: Topic ID
+      description: รหัสหัวข้อใน dossier เช่น g2_06, g4_03
+      placeholder: "g2_06"
+    validations:
+      required: true
+
+  - type: input
+    id: topic-title
+    attributes:
+      label: ชื่อหัวข้อ
+      description: ชื่อหัวข้อที่แสดงบนการ์ด
+      placeholder: "อันดับมะเร็ง"
+    validations:
+      required: true
+
+  - type: input
+    id: source-clip
+    attributes:
+      label: Source MedUMORE clip / timestamp
+      description: ลิงก์คลิปหรือรหัสคลิป และ timestamp ที่เกี่ยวข้อง
+      placeholder: "https://www.medumore.org/course/... @ 12:34"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-text
+    attributes:
+      label: Current text
+      description: คัดลอกข้อความปัจจุบันที่ต้องการแก้ (ระบุว่าอยู่ในหัวข้อ/การ์ดใด)
+      placeholder: "การ์ด #3: ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-correction
+    attributes:
+      label: Proposed correction
+      description: ข้อความที่เสนอแก้ พร้อมเหตุผลและแหล่งอ้างอิงเพิ่มเติมถ้ามี
+      placeholder: "ควรเป็น ... เพราะ ... (อ้างอิง ...)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Additional evidence (optional)
+      description: บทความ ตำรา หรือแนวทางเวชปฏิบัติที่สนับสนุนการแก้ไข
+      placeholder: "ชื่อแหล่ง, ปี, ลิงก์"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: ระดับผลกระทบ
+      options:
+        - คำผิด / รูปแบบการพิมพ์
+        - ข้อมูลคลาดเคลื่อนเล็กน้อย
+        - ข้อมูลคลาดเคลื่อนที่อาจกระทบการตัดสินใจทางคลินิก
+        - ล้าสมัย (มีแนวทางใหม่กว่า)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: การยืนยัน
+      options:
+        - label: ฉันตรวจสอบต้นทาง MedUMORE หรือแนวทางเวชปฏิบัติแล้ว
+          required: true
+        - label: ฉันไม่ได้แนบข้อมูลผู้ป่วย ชื่อ หรือ HN ใด ๆ
+          required: true

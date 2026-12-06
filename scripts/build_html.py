@@ -3,7 +3,7 @@ import json
 import re
 from pathlib import Path
 
-BASE = Path(r"C:\Users\Plubs\Documents\MDCU\medumore-challenge-mentor")
+BASE = Path(__file__).resolve().parent.parent
 DOSSIER_DIR = BASE / "data" / "dossiers"
 MANIFEST_PATH = BASE / "transcripts" / "manifest.json"
 OUT_HTML = BASE / "index.html"

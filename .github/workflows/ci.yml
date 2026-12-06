@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-check:
+    name: Build and validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile build and check scripts
+        run: python -m py_compile scripts/build_html.py scripts/check.py
+
+      - name: Rebuild index.html
+        run: python scripts/build_html.py
+
+      - name: Verify generated HTML is committed
+        run: git diff --exit-code -- index.html
+
+      - name: Repository and HTML checks
+        run: python scripts/check.py
+
+      - name: Whitespace check
+        run: git diff --check

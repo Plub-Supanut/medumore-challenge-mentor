@@ -1,0 +1,82 @@
+name: Bug report — HTML / PDF / filters
+description: แจ้งปัญหาการแสดงผล การพิมพ์ PDF การกรอง หรือการค้นหาใน study kit
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ขอบคุณที่ช่วยตรวจสอบ study kit นี้
+        กรุณาแนบ **วิธีทำซ้ำ** และ **ข้อมูลเบราว์เซอร์/ระบบปฏิบัติการ** ให้ครบ
+        หากปัญหาเป็นเรื่องเนื้อหาทางการแพทย์ ให้ใช้แบบฟอร์ม *Medical content correction* แทน
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: สิ่งที่เกิดขึ้น
+      description: อธิบายอาการที่เห็น และสิ่งที่คาดว่าจะเกิดขึ้น
+      placeholder: "เช่น กด 'เฉพาะ Hub ทางการ' แล้วการ์ดซูโม่บางส่วนยังแสดงอยู่"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: ขั้นตอนทำซ้ำ
+      description: ระบุขั้นตอนสั้น ๆ ที่ทำให้เกิดปัญหา
+      placeholder: |
+        1. เปิด index.html
+        2. คลิก ...
+        3. เห็น ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: ส่วนที่ได้รับผลกระทบ
+      options:
+        - การแสดงผลหน้าเว็บ (desktop)
+        - การแสดงผลหน้าเว็บ (mobile)
+        - การค้นหา / ตัวกรอง
+        - โหมดซ่อนคำตอบ
+        - การพิมพ์ / ส่งออก A4 PDF
+        - ไฟล์ HTML / การเปิดแบบ offline
+        - อื่น ๆ
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: สภาพแวดล้อม
+      description: เบราว์เซอร์ เวอร์ชัน และระบบปฏิบัติการ
+      placeholder: "Chrome 131 / Windows 11"
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: แหล่งที่มา
+      description: เปิดจาก GitHub Pages, ไฟล์ release, หรือ clone ในเครื่อง
+      placeholder: "GitHub Pages / release v1.0.0 / local clone"
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: ภาพประกอบ (ถ้ามี)
+      description: ลากไฟล์ภาพมาวางได้ — กรุณาเบลอข้อมูลผู้ป่วยหรือข้อมูลส่วนตัวก่อนอัปโหลด
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: การตรวจสอบเบื้องต้น
+      options:
+        - label: ฉันลองเปิดซ้ำในเบราว์เซอร์อื่นหรือโหลดหน้าใหม่แล้ว
+          required: true
+        - label: ฉันไม่ได้แนบข้อมูลผู้ป่วย ชื่อ หรือ HN ใด ๆ
+          required: true

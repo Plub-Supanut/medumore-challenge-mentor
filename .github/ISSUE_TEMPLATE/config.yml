@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official MedUMORE Hub
+    url: https://www.medumore.org/category/hub?home_content_ids=31,9,78
+    about: ต้นทางวิดีโอและบทความทางการของ MDCU MedUMORE — ใช้ตรวจสอบก่อนแจ้งแก้เนื้อหา
+  - name: Repository standard
+    url: https://github.com/Plub-Supanut/plub-standard/blob/main/GITHUB_STANDARD.md
+    about: มาตรฐาน README, release, CI และ metadata ที่โปรเจกต์นี้ใช้
