@@ -3,7 +3,7 @@
 **Project:** MedUMORE Challenge Mentor Study Kit
 **Repository:** <https://github.com/Plub-Supanut/medumore-challenge-mentor>
 **Maintainer:** Plub-Supanut
-**Content reviewed:** 2026-12-06
+**content reviewed: 2026-12-06**
 
 ---
 
