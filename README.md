@@ -7,7 +7,7 @@
   <!-- 2. Badges -->
   <p>
     <a href="https://github.com/Plub-Supanut/medumore-challenge-mentor/releases/latest"><img src="https://img.shields.io/github/v/release/Plub-Supanut/medumore-challenge-mentor?style=flat-square" alt="Latest release"></a>
-    <a href="https://github.com/Plub-Supanut/medumore-challenge-mentor/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Plub-Supanut/medumore-challenge-mentor/ci.yml?branch=main&amp;style=flat-square&amp;label=CI" alt="CI status"></a>
+    <a href="https://github.com/Plub-Supanut/medumore-challenge-mentor/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Plub-Supanut/medumore-challenge-mentor/ci.yml?branch=main&style=flat-square&label=CI" alt="CI status"></a>
     <img src="https://img.shields.io/badge/offline-ready-0b5d4f?style=flat-square" alt="Offline ready">
     <img src="https://img.shields.io/badge/19_topics_%C2%B7_186_sumo_cards-6b4c83?style=flat-square" alt="19 topics and 186 Sumo cards">
     <img src="https://img.shields.io/badge/content-TH-2f5d8a?style=flat-square" alt="Thai content">
